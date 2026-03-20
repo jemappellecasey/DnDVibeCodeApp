@@ -1,0 +1,20 @@
+LanguageName,LanguageOrigin,LanguageRarity,LanguageD12Weight
+Common,Sigil,Standard,
+Common Sign Language,Sigil,Standard,1.0
+Draconic,Dragons,Standard,1.0
+Dwarvish,Dwarves,Standard,2.0
+Elvish,Elves,Standard,2.0
+Giant,Giants,Standard,1.0
+Gnomish,Gnomes,Standard,1.0
+Goblin,Goblinoids,Standard,1.0
+Halfling,Halflings,Standard,2.0
+Orc,Orcs,Standard,1.0
+Abyssal,Demons of the Abyss,Rare,
+Celestial,Celestials,Rare,
+Deep Speech,Aberrations,Rare,
+Druidic,Druidic circles,Rare,
+Infernal,Devils of the Nine Hells,Rare,
+Primordial,Elementals,Rare,
+Sylvan,The Feywild,Rare,
+Thieves' Cant,Various criminal guilds,Rare,
+Undercommon,The Underdark,Rare,
