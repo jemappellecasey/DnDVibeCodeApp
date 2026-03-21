@@ -15,3 +15,8 @@ backend/node_modules/
 # Vite build output (from npm run build)
 frontend/dist/
 frontend/dist-ssr/
+
+DnDDMG2014.pdf
+DnDDMG2024.pdf
+DnDPHB2014.pdf
+DnDPHB2024.pdf
